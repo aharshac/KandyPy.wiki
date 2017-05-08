@@ -1,5 +1,3 @@
-# Package Reference
-
 ## Class **Account**
 An account is automatically created for you when you register on the Kandy portal. An account has an API key and API secret, that are visible at the My Kandy section ("My Projects" tab) of the portal once you are logged in.
 
