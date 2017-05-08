@@ -6,7 +6,7 @@ This article will help you to use the library in a project.
 
 ## Tutorial
 ### 1. Install Kandy Python Library     
-We will be download and install it from [**PyPI** - The Python Package Index](https://pypi.python.org/pypi)    
+We will download and install it from [**PyPI** - The Python Package Index](https://pypi.python.org/pypi)    
 Run `pip install kandy` in a terminal window.     
 
 ### 2. Write Python Source Code
