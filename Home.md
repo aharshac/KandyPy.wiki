@@ -16,17 +16,19 @@ Run `mkdir KandyPyTest && cd KandyPyTest` in a terminal window.
 
 2. Create a Python file.    
 We will use **`test.py`** as our source file.    
+The UNIX **`touch`** command will be used to create an empty file.    
 Run `touch test.py` in the same terminal window.
 
 3. Edit source file.    
-We will use **`gedit`**. But feel free to use your favorite editor.    
+We will use **`gedit`**, the [**GNOME Text Editor**](https://wiki.gnome.org/Apps/Gedit). But feel free to use your favorite editor.    
 Run `gedit test.py` in the same terminal window.
 
 4. Import Kandy Python Library.    
 Type `from Kandy import *` at the beginning of the source file.
 
 5. Write program logic.    
-Don't forget to fill in the Kandy authentication details.
+Don't forget to fill in the Kandy authentication details.    
+You can also use the [example code](https://github.com/aharshac/KandyPyLibExamples/blob/master/SMS.py) from the [KandyPyLibExamples](https://github.com/aharshac/KandyPyLibExamples) demo project.    
 
 6. Save file.    
 
